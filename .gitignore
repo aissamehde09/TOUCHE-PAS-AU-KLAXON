@@ -1,0 +1,11 @@
+/.env
+/vendor/
+/.phpunit.cache/
+/.phpstan.cache/
+/.idea/
+/.vscode/
+Thumbs.db
+/composer.phar
+/cacert.pem
+/tools/
+/.tmp-smoke.sqlite

@@ -1,0 +1,27 @@
+erDiagram
+    UTILISATEUR ||--o{ TRAJET : "propose"
+    AGENCE ||--o{ TRAJET : "est le départ de"
+    AGENCE ||--o{ TRAJET : "est l'arrivée de"
+    UTILISATEUR {
+        bigint id PK
+        varchar nom
+        varchar prenom
+        varchar email UK
+        varchar telephone
+        varchar password
+        enum role
+    }
+    AGENCE {
+        bigint id PK
+        varchar ville UK
+    }
+    TRAJET {
+        bigint id PK
+        bigint agence_depart_id FK
+        bigint agence_arrivee_id FK
+        datetime date_depart
+        datetime date_arrivee
+        tinyint places_totales
+        tinyint places_disponibles
+        bigint utilisateur_id FK
+    }

@@ -1,0 +1,30 @@
+// Palette institutionnelle - modifier ces variables suffit pour décliner le thème.
+$primary: #0074c7;
+$secondary: #384050;
+$success: #82b864;
+$danger: #cd2c2e;
+$info: #00497c;
+$light: #f1f8fc;
+$dark: #384050;
+$body-color: #253041;
+$body-bg: #f8fafc;
+$border-radius: 0.75rem;
+$border-radius-lg: 1rem;
+$font-family-sans-serif: "Inter", "Segoe UI", system-ui, sans-serif;
+
+@import "../../node_modules/bootstrap/scss/bootstrap";
+
+html, body { min-height: 100%; }
+body { display: flex; flex-direction: column; }
+.site-main { flex: 1; }
+.app-navbar { border: 1px solid rgba($secondary, .25); border-radius: 1rem 1rem 2rem 1rem; }
+.brand-mark { color: $info; font-weight: 800; letter-spacing: -.03em; }
+.hero-panel { background: linear-gradient(135deg, rgba($light, .95), rgba($primary, .08)); border: 1px solid rgba($primary, .12); }
+.table-app { --bs-table-striped-bg: rgba(56, 64, 80, .055); }
+.table-app thead th { background: $secondary; color: white; white-space: nowrap; }
+.table-app tbody td { vertical-align: middle; }
+.action-group { white-space: nowrap; }
+.form-card, .metric-card { border: 0; box-shadow: 0 12px 35px rgba($secondary, .08); }
+.metric-card { border-top: 4px solid $primary; }
+.required::after { content: " *"; color: $danger; }
+@media (max-width: 991.98px) { .app-navbar { border-radius: 1rem; } }
